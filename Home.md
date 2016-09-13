@@ -3,4 +3,7 @@ Double Key, một ứng dụng giúp đa người dùng trên Android, cố gắ
 
 Double Key, an application that supports multiple users on Android, trying to protect the user's data. Applications are in the developing stage. The application supports Android platform 4x and later.
 
+** Picture demo
+[[https://drive.google.com/file/d/0B_BoeyL2ZQ2PVXYxTGh2SjBGTmc/view?usp=sharing]]
+
 ***
